@@ -1,56 +1,80 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "type": "rss",
   "thailand": [
     {
-      "title": "จุลพันธ์ปัดกระแสข่าวปรับ ครม. ลั่นเป็นไปไม่ได้ที่หัวหน้าพรรคไม่รู้ มั่นใจผลงานรัฐมนตรีเพื่อไทย ติดตามการบ้านไม่ปล่อยฟรี",
+      "title": "\"สมเด็จพระสังฆราช\" ประทานพระคติธรรม-พรปีใหม่ 2570",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "THE STANDARD",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cUJxcHkwLU1hWTh2WnctT1BlUmdBZF9BVzNHQnNFOTdfeGpERHYtQ0pxMjNtMVN3SzFpYTlVc1JEOGJvSHhWWWxMczhRSGVvcXBxRENmMWdXZnR1b0ZtS3c0aEhRRERESkJvUUxjcTI?oc=5",
+      "source": "Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3dGRZS3BCbEp4b0dvcDMzSGdJQ2JoWncwcExkWVNCUjBVM1ctbWRSYy1wdTJOYTlfb2ctRHJmTlo3UDhjM3prTV9abDJpbURFWVdmS3YzYVY?oc=5",
       "icon": "🇹🇭",
-      "published": "24/12/2026 11:49"
+      "published": "25/12/2026 09:24"
     },
     {
-      "title": "รัฐบาลย้ำ อินฟลูฯ ต่างชาติทำงานในไทยต้องมี Work Permit ก่อนเริ่มงาน",
+      "title": "สำนักศิลปากรที่ 10 เคลื่อนย้าย \"ทับหลังบุถ้ำ\" กลางเมืองโคราช",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5RmxyNEh4S2NwZDM4enRnZTE4dUxtcWZvaERJRTJuaVY3SlZabEpzSVVoNnlrUlh1aUlXN0RteUdVaDNMcENLQVJTcDR0V0pna2lOdEx5cDM?oc=5",
+      "icon": "🇹🇭",
+      "published": "25/12/2026 09:15"
+    },
+    {
+      "title": "\"ทรัมป์\" ชั่งใจเปิดปฏิบัติการทางทหารต่อคิวบา",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uZXZHdVJIMmtmNE5yaUNxRVR5anNhWldxTGVyWHNobVI0SDlqZXMyZi0tWmdMZTRfN2pLRzJGS2ZVSUtWMGF3aVdPX0IyOGI0Z1dwU0ZXV0I?oc=5",
+      "icon": "🇹🇭",
+      "published": "25/12/2026 06:29"
+    },
+    {
+      "title": "ดูย้อนหลังฉับไว - ข่าวดึก | Thai PBS รายการไทยพีบีเอส",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Thai PBS",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42dHJKS1Y0WW8zYWpfWkJHaW94QkVqVWYySk9GRktFQWlLTjJSOFFxdnJpakpPeTlQYTZGNTZJTmZXSkdFMWU1b3lmc2U4WG5wdG9HRDRES0JDbC1B?oc=5",
+      "icon": "🇹🇭",
+      "published": "25/12/2026 00:06"
+    },
+    {
+      "title": "อุตุฯ ฉบับ 2 เตือนไทยตอนบนอุณหภูมิลด 3-8 องศาฯ เช็กจังหวัดเข้าเกณฑ์ \"อากาศหนาว\"",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "ไทยรัฐ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNldGT3FxUXpTSGdzeW9yQzJLVjJUc3dQTVV6RHFfNjkyOElFa25weEdvWldTM3JicWMwczNNWjluaW1aeWRNcTRjYmd4VURBcmRUdnhpbi1VRzA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2VlVSSXI3WXN5REJWOE5obVpKRk8wVjlSal8yM3luenZPem1TaFhHS3pPOVdnY0NxTTlVYmN1cWpIcnlQOTF5amFaakhhMmZEN0QwMnVYdHo?oc=5",
       "icon": "🇹🇭",
-      "published": "24/12/2026 11:37"
-    },
-    {
-      "title": "รวบ \"พิมพิมล-ธนบัตร-ธานี\" โยงเส้นเงิน \"กัน จอมพลัง\"",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZOUpjTXpMamx4c3ZpRUhRYnBocVk3dmtDZWs0ME5kSEpiSmJ6S19mSG1YQXNLMVVUVlpfWlJDS01jTnMzYlYySTNheHJQdHhDZktpdE9FUDE?oc=5",
-      "icon": "🇹🇭",
-      "published": "24/12/2026 09:51"
-    },
-    {
-      "title": "รมว.กลาโหม ปัดตอบปมสถานการณ์ชายแดนใต้ ผบ.ทบ.ยันเรียบร้อยดี",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBakNKQkZPd09GYmlTVFBHRjd4bE1QNHUxRjg2dTdQd0trTjA1bEpKMjlrclVtWkdveUtXYTJneF90czJtTkV3UjRqMmhLLXhFMHRwSVQycHY?oc=5",
-      "icon": "🇹🇭",
-      "published": "24/12/2026 09:11"
-    },
-    {
-      "title": "กรมอุตุฯ ประกาศ ฉ.1 อีสานอุณหภูมิจะลดลง 3-7 องศาฯ 27-30 ธ.ค.นี้",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Thai PBS",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yQUY5Unl2bUdCUXgwTVdTN2d5X1JqSjh4dGRBT0kya0NCU0RUR21SVzVGRGdHdFdZTUxxRVNxRGJwbWJmZGstVkRMZDJjWTJGNDhROHVwRG4?oc=5",
-      "icon": "🇹🇭",
-      "published": "24/12/2026 07:17"
+      "published": "24/12/2026 19:06"
     }
   ],
   "world": [
     {
-      "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+      "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
       "icon": "🌏",
-      "published": "24/12/2026 10:08"
+      "published": "25/12/2026 06:03"
+    },
+    {
+      "title": "India | Latest News & Updates",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BRS1adzJoeFlUU0FSNWktWG9WamR6dUJfRGREY2VUZ3FCVENXZkFseEhpZE1iakJRakt0cmJ0VWVsQm1ZSTJ0QjQ3QnBZdlpjcTZr?oc=5",
+      "icon": "🌏",
+      "published": "24/12/2026 20:24"
+    },
+    {
+      "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5",
+      "icon": "🌏",
+      "published": "24/12/2026 17:34"
+    },
+    {
+      "title": "US, China agree to extend trade truce for six months despite chip tensions",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+      "icon": "🌏",
+      "published": "24/12/2026 04:18"
     },
     {
       "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
@@ -59,108 +83,92 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ?oc=5",
       "icon": "🌏",
       "published": "24/12/2026 02:15"
-    },
-    {
-      "title": "Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEhNMWZQUzhuQmpDSHVlT0dPYXNWMW5maTJzRllDWjhIekw2SGdSTnJ0MElXVTZHZEFCaVFtRldRVDVLTUxtZkZiX0FvUlBYU1NESGFWQTdNcUVnS3dWVEJyeGtTNUZQbzlTSTJaaEhEOXl2UzZFWXgwUDBTQmlWRlBwNTZSYld6YnJFbzVGNUkwNjh2UXFablRmbF9RejBERWZuTDhhMXRNZHU5eDBOVGc4NWhvT3BqdnFldVdlZXU4VzQ?oc=5",
-      "icon": "🌏",
-      "published": "23/12/2026 20:45"
-    },
-    {
-      "title": "Lebanon inaugurates a second international airport",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHVlNXhDNmV4X3ltb2Q1VHRuS003MUdhSU5fcEZYb0hyMkhCdFZkUVU3N25ubU5xUjNEZTBSXy1PYU5OSU9lNTFwaTdkNXpVQS1QOUZLV29jNEdrZTMyWDdtZElQMHA0eWRiQUVsbGxMX1BFR2xVZHYyb3VybWFoM3JrTXpqZVYwUWZLRkZoX1N0anAtaXY0ejY5TDY1Zw?oc=5",
-      "icon": "🌏",
-      "published": "23/12/2026 19:40"
-    },
-    {
-      "title": "BBC",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wSmFiYkVFWXFQcE54XzFvb1ItdmdlX1UxRE90a0xBaHc3LUd5dkw2SVl2Vmd2dWFUV19sS1Q0YnZ3eDluNEowMXFqZEV2NHVEY0doNmFkRHdMYWE3?oc=5",
-      "icon": "🌏",
-      "published": "23/12/2026 13:59"
     }
   ],
   "finance": [
     {
-      "title": "หุ้นค้าปลีกลุ้นเฮ! คลังจ่อฟื้นช้อปดีมีคืน ชู HMPRO-CRC-ILM",
+      "title": "SET พักตัวรับคริสต์มาส หวั่นสงครามชิปปะทุ อินโนเวสท์ เอกซ์ ชู CRC-BBL",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "ประชาชาติธุรกิจ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NW1waWg1NWd0N0tvam5jX01qcGptdmY3cWdDcTZwd0pYcDhCejBGcUtWelJLd1VfUVkxV2RyMm5xbXJ0VFNXMXRiY1VnTVppSC1hQ2hQTGpERXM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qZFk1UVU5LURDLXBURDBtdXBIVE9KVmp5ZS14ZFI2c2RaYUprNjVKLW5xSkpIRmV3a3AtR1p6M1FCY2pnZUY2b3VDWnl3UnRKaGNScUV6bUhZMnc?oc=5",
       "icon": "💰",
-      "published": "24/12/2026 11:31"
+      "published": "25/12/2026 09:24"
     },
     {
-      "title": "หุ้นไทยรับแรงหนุน 3 เด้ง การค้าคลาย-GDP ดีขึ้น-ต่างชาติซื้อ ชู DELTA-KCE-THAI",
+      "title": "7 ปัจจัย ทำไมปี 2027 จะเป็นปีที่ดีของตลาดหุ้น",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "ประชาชาติธุรกิจ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zVm1NekROQTdCRlRaalFLSmVyNk9hZVNmTjdfTHRzS2pZbTFmcmd2X2ZhVE55UWM1YUw5aEJsN3lWejhBNjZUZGo0YUx1RVhyc00xX1BEVmNudmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMkY3djhzemNRdVlYZldKakU5bkdJaDJWMUJCeVlFSjdUZUpoSEVpNjdsVUVCR0ZPamJldDRuVG5TaWRZNkdiZUJpUktoRHFROG5WS1ppNjRTbm8?oc=5",
       "icon": "💰",
-      "published": "24/12/2026 09:00"
+      "published": "25/12/2026 08:21"
     },
     {
-      "title": "ก.ล.ต.-ตลท. แจงปม ‘Short Sell’ ยืด Uptick Rule อีก 6 เดือน พร้อมกางข้อมูลโต้ทำเฮียริง 71 ราย มีโบรกเกอร์ 36 ราย จากทั้งหมด 38 ราย ยืนยันครอบคลุมนักลงทุนทุกกลุ่ม",
+      "title": "สงครามยุคใหม่วัดกันที่ความเหนือกว่าในการตัดสินใจ : พล.อ. ทรงวิทย์ หนุนภักดี กับทิศทางการเปลี่ยนผ่านกองทัพไทย",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "THE STANDARD",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wcmpaMW5WbURkUWZfSFNPQTMtSjV3UFhneU1EZ2FzbWM2S3FMemtaeHEyX1ItQ1h3M3V0Mk1DWlRNS0JDNEp5akxTUGNhR0h2akoxRkV1ejBuNk9VUXFuN1plVFdBWnVF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JZ2F0TlNPSmRBZEdpUkhtRHF3TmFJb0NwRTJOT0hiVWk3TXQ2a0dzSzBmX0s3Yk14ZWE4d2U2bFgxNERPLWdCWGhhWjhoR2M3Q3FjX0J6V3dSTWhxWmhQc3MzT1pIM0N5RHMxZUpsYUxpZHUydEtjXzBDYzE?oc=5",
       "icon": "💰",
-      "published": "23/12/2026 20:52"
+      "published": "24/12/2026 20:17"
     },
     {
-      "title": "ตลท.-ก.ล.ต. กางข้อมูลชอร์ต ชี้แจง กมธ. จับตา 6 เดือนชี้ทิศทาง Uptick",
+      "title": "2 แม่ทัพตลาดทุนไทยกางวิสัยทัศน์-ผนึกกำลังปั้น SET โต",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "ประชาชาติธุรกิจ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1reTJmZmNMQy10Q29xSEZ4b0NoZ3hSVllmZk1RT243S0swUHVkQ293TUM3OU8yWFItNm02LWxYMzNLMjdHUHRIVkR5Mzk5dnlTWTBuejVlUU8wUk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RYkE5NVlkWkl3WnhoeEFMdDc1WUE3dE92bnVQZ19fQTNsWmtoZnBLUU1zakU1VDVyeWhmZ2JhOGU0MzhkM2Rmc3RkTXIzVF9LMHkwaTNTd2VyOE0?oc=5",
       "icon": "💰",
-      "published": "23/12/2026 15:08"
+      "published": "24/12/2026 17:45"
     }
   ],
   "technology": [
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOFNZRUJiU2lSRDZmUVdKQW1nSG9TWEY5dE5hN05sTlN5STk2OGJickJjRU5WRGZrYWp1YWx6a3pjY01NLU51cnFENTFzRlB4VEl4endVTjdtZEs2Uk54LUZPRjZWbFBhN21rTFdRalg3N2Q1XzYzOUlaUWcybTY5TGpkWnNtVkVfVUF4UGJEbzBKMHVDZjNHckFBNGVYZ0tJcUFYbFU5SlFZd2ZhUVNack5RU05NRTIxOHhWTm9Jekc2U3FRY2tTSDN6UkluWEl4OFIxZVVB?oc=5",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXJzdk00M3JIVF9XZnhFNVl3OHZPbmotWEV0SXBIQkVpNWlVa2pyaDdKOUd6a2ZTLWpnQTZPZHBZWDB0anRSR21OT3VxTDd1N0FFYmQ0Nm9id2RRVEkxNnVhQ29pY1ktcTRKekY3VzhUQnBxcE5nYmdxdlFTdTNKYVBzVGJUVEF2ME12SUNmdEZXQUFZRDRtSzY4dmtXWEpmMXpMZ0JB?oc=5",
       "icon": "🤖",
-      "published": "24/12/2026 05:19"
+      "published": "24/12/2026 20:08"
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDl5TmdOSFNHSFN5QVVOaVk2Zlk5c2tOMk9pZ1NUSXd0cEg2RmxObm1xUm1QWmI1eUdnWnFzdUZZemJDNE5Ib1duSXFlZzBfTHJ2T0xkblZhYm9xb3A0Y1VYZU5rUko5M1NvbHVFUjBCRWxzZk9CU1ltU0FleVJLRlFONm4zZ05GSC1jaTQ0YTh3SFd0NGpBY0E1SnJ1VktTRllN?oc=5",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMnVyaU1OX2xld1I5SVFSZzR4djllZF9hVF91djNYYlNqbXNYTXRHbnFYM0VxM0pZM0taeDQ4Q2Z3c3U0V011Nk9YZkt0OUhtSnk3QkFjLTNVOXUyR3NnRGN0TnlselNVUVpiUG9NenhqTEdNZjdNb1Q2dUtYSUhsQW45X1Vnb3dwNGpKVXNJaW5ucmh1WmE3dEhnUXVnMmN2QnpOQ3NYLUE?oc=5",
       "icon": "🤖",
-      "published": "24/12/2026 01:51"
+      "published": "23/12/2026 23:07"
     },
     {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "title": "Friend’s AI pendant is now $999 per month",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxDYnQ3YV93SzRvNlRZSksyeGJacVRMSWlfTlFNYXNHSEczNW5NNmI2ZUFNMWJGSWU5UXpfUmhMcnBic0tHOXFGR1NHX3U0Wm9lU29RdVVNTWZmeWNxSzZaVlFYOUdtbXR6X0lJdDdhdEtzR3dnNWRKSnY0eEY3ZFhDTjNKOEloLUctenZxbjMwWXh1SkR1T0p5SGNGdXBCajNsbE0zM1JYanZqa2c?oc=5",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkktVllRaVQ4ZFdNZjBObll2QzZQd1VrUS1pT0VEU2piVzdISGlUclNna3RwTmFTbnVydHQ2SGNJUDkzT1QwVWV5MW55TElTcm5QaF9qWGZjSlB4YW9BZzFORXp3b2pPeUhlX2RsOUduVXRzb2N3UFhZRXQxWWZlWjFvVUpSc3p2?oc=5",
       "icon": "🤖",
-      "published": "24/12/2026 01:12"
+      "published": "23/12/2026 21:03"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "title": "“Tech bros are hiring witches. It’s a thing.”",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW5QbE11al9jREFwRjVPaDN0eldlWDEzT2tMbm91UWNrNHYwVGVJVUh2SGdkSDhuSjZpWEJuNUwwUmp2VVBITk9la3dsVXRxV1NsTS1KdGxvajlFSWVEQ2l4U05wSlljdjQ5Z3AxLVlObVd2dGRxYmxhYTJ5N3FwN2pkaS1kdm8tM1BrUTNkTndWc2EwQWtsa0pnM1k0dVN6YkF6ZHZFWDlyTEpsTWdwOUZEX1dCRkM0Uk5nZFQxTF9xdWR6WG04RQ?oc=5",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRG5tcGl0T2xEUVRscFk1bi1CMm9aQ2ZwY1JJQk9ZZE15TURvekplc2l1YVdoS2NGbDRfaVdGM194MVlPN2R0UE1EVEZpWWxVN181OGk4cGxoQm9ZckoxLTI2UGwzNUZsQUd3VFpZVVNsWDN0cWtwSGZOenI3aVhmRElHZmdSellmZ2lBSXFzNWE2cU51M19xVWRGT0xzVDM3Rnc?oc=5",
       "icon": "🤖",
-      "published": "23/12/2026 23:43"
+      "published": "23/12/2026 19:52"
     }
   ],
   "sports": [
     {
-      "title": "Aiyawatt Continues with Leicester Cancels Team Sale and Resolves Eva Elfie Controversy",
+      "title": "Aiyawatt Explains Ending Sale of Leicester City Financial Stability Remains",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "ไทยรัฐ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xb080VHNDZHdLazczTnZzM2lJMHFuMnhtSVN1NmZIY1ZZSE55SGlwNGY1eFJHYzBNdktwRzZqM0txS2d3Y0ZzVU9tQThwM25PdVlKaFcySmE1b1VZV0JQVWs1TW5HYjVIZGw1VXE3ckVaM3hI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERHM4MzE4XzhNM3pGQnNvOUJTUXFwSTFlcnFINEJpejdVWUx3d2dJZWdud1YzRHNDVnNsUWlRa2wzbHFBVWZocXZORm9vRmMtamFzcXA5SGl2RVBxamRmRUdB?oc=5",
       "icon": "⚽",
-      "published": "20/11/2026 15:00"
+      "published": "26/11/2026 09:01"
+    },
+    {
+      "title": "Confirmed Schedule for 7HD Football: Quarterfinals and Path to the Championship",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "ไทยรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YaFRjamktTnBlLXVwMUJBbGJZR3MyeVRkQWMtand1VGR2b1NqdVA5dkxtQ0JEaThyOVRtaEpHWWo4VzljY2hJdTc5eGVIQ1JjOUdDTGNqM1JkUG5VMnlCNTBB?oc=5",
+      "icon": "⚽",
+      "published": "25/11/2026 15:00"
     },
     {
       "title": "Madame Pangs Latest Move After Thailand Wins Kings Cup 2026 in Sisaket",
@@ -169,32 +177,16 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8zMmRPQ1pSVF9yLWo4WVd2dEFBbks3dm1KaTktOUJoOGF3bHVWdHkxOG1BNmU2dEpMQjNUS3JyRGJIcHpxZzRQSUpsdGF0S3NrdEFxcG9PaDdkQlBWYnVjRlJn?oc=5",
       "icon": "⚽",
       "published": "18/11/2026 15:00"
-    },
-    {
-      "title": "Four Jaturamit Institutions Unite to Launch the 1st Jaturamit Esports Competition",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "ไทยรัฐ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1abWZHVnRvRl8xZkdHLUFmMTcxRS15MXAyellnaTFJNFNSM0pXNnF0SEp6OVpNQUVUMXpZeVlyWE9NVTJyS09KTEFzaExWNWZoT0dsb0RkaFRKZw?oc=5",
-      "icon": "⚽",
-      "published": "30/10/2026 14:00"
     }
   ],
   "music": [
     {
-      "title": "The 100 Best Albums of 2026",
-      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
-      "source": "Rolling Stone",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wYk54WTVfRmhFMGVKMjNxeGpXVEFmWkpGXzVCY0dzRnJGYWJlUWI5RjlYMlJRRmRFQmtHVl9JQkJhYk9FWE9YbXlVVUl2d1phZVBxVUdIcGo1NmVHZ0RUVTJVNG5wYmlDWVB4bnhIdGZPNGgtSVRwQw?oc=5",
-      "icon": "🎧",
-      "published": "07/12/2026 15:00"
-    },
-    {
-      "title": "The 30 Best Christmas Songs of the 21st Century (So Far): Staff Picks",
+      "title": "Angine de Poitrine's 'Vol. II' Was One of the Highest-Selling Albums of 2026 in Canada",
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpQlF5YXJVVkhHVkZwYWJPWVdIWlotcTNVdFRZSHdiT045anFVWW4wd1ZiNm9XREFFSDQwZ3B1UHE5bEhHNF9XeVZMbklFLUE5N3FkeGFnMWNTRThicFQyZGRyTklsWkJY?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZS1felMwZFVzbFAzT3B5UXpRTVE1QmdBV1M5TE1WNkdvakFmMHNNYWFUWE1PQXkwR2hDSURvVUQ2ME1Da2pGM21SVjE5d2NwT28zclcyQmVLdmE1ajN1QTNWUU1DTmxRbXVXUnhfUE9kMzNTSDBiSVhKVUFpSklwUUdVMnE2ajlSaEF2WjRpNzhCWjF0TzhzZERCOEhhYnFu?oc=5",
       "icon": "🎧",
-      "published": "01/12/2026 15:00"
+      "published": "15/12/2026 15:00"
     },
     {
       "title": "Grammy Nominations 2027: See the Full List Here",
@@ -209,6 +201,14 @@
       "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
       "source": "Rolling Stone",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWVFVVluQXBNdU9lMVNjQnBsa2dpZ0V2cjVsOEdUWHRtbGFiNkdGcWdFRlozZHZ3eEE4d3g4Z1Q0RHlCYURyblFib3BqaDJSdmktLUpkNE5zV0VONzU2SDFNTWNLVS1IQ243Tm9OblRwQXR1Sm9hUERmS19GOVBRZjlBdlgzdWxvb1FzbXZn?oc=5",
+      "icon": "🎧",
+      "published": "16/11/2026 15:00"
+    },
+    {
+      "title": "Raye, Rosalía, and Ella Langley Lead 2027 Grammy Nominees",
+      "summary": "อ่านรายละเอียดเพิ่มเติมและตรวจสอบข้อมูลล่าสุดจากเว็บไซต์ต้นทาง",
+      "source": "Rolling Stone",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hVms2bF82Wm54TmdKMmpBYUpDNkRHbWFaMGZJYTZOYnNFc042SjRCVVNpckRVRlJqVEx6UW9XU2VWN2tXdDFwVEhMZE9qSGQ2T204T2x5UkFNOE40WWtyUlNWdWJUYTNFVmQ3TS1ua2JDcUpYSzRF?oc=5",
       "icon": "🎧",
       "published": "16/11/2026 15:00"
     },
@@ -275,9 +275,10 @@
   "history": [],
   "quick": [],
   "games": [],
-  "generated_at": "2026-12-24T12:56:53.536824+07:00",
+  "generated_at": "2026-12-25T12:51:17.323280+07:00",
   "warnings": [
-    "sports/Reuters: HTTPError"
+    "technology/TechCrunch: HTTPError",
+    "technology/THE STANDARD: HTTPError"
   ],
   "thought": "พาดหัวจาก RSS อาจมีข้อมูลไม่ครบ โปรดอ่านและตรวจสอบข่าวจากลิงก์ต้นทาง"
 }
